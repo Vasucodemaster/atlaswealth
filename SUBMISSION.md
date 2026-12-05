@@ -7,7 +7,8 @@
 **Institute Name:**VIT Vellore
 **Roll Number:** 23BKT0072 
 **GitHub Repository:** https://github.com/Vasucodemaster/atlaswealth 
-**Frozen Commit SHA:** [FINAL COMMIT SHA]
+**Frozen Commit SHA:**11fe9d7621d80e93c59ec2edb82b1949d67d8ef2
+
 
 ## 1. Problem Definition
 
