@@ -6,7 +6,7 @@
 **Candidate Name:**Prajjwal Joshi
 **Institute Name:**VIT Vellore
 **Roll Number:** 23BKT0072 
-**GitHub Repository:** [REPOSITORY URL]  
+**GitHub Repository:** https://github.com/Vasucodemaster/atlaswealth 
 **Frozen Commit SHA:** [FINAL COMMIT SHA]
 
 ## 1. Problem Definition
